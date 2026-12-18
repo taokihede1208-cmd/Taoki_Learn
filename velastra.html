@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Velastra｜陶以恩</title>
+<meta name="description" content="Velastra 是陶以恩目前製作中的太空漂流遊戲。">
+<meta name="theme-color" content="#101110">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/fonts/display.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pages.css">
+<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/mobile.css" media="(max-width:820px)">
+<script src="assets/js/boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="nav" data-tone="clear">
+  <a class="nav-name" href="index.html">陶以恩</a>
+  <nav aria-label="主選單">
+    <a href="index.html">首頁</a>
+    <a href="journey.html">學習歷程</a>
+    <a href="physics.html">物理</a>
+    <a href="velastra.html" aria-current="page">Velastra</a>
+    <a href="files.html">檔案庫</a>
+  </nav>
+  <button type="button" class="motion" id="motion"></button>
+</header>
+
+<main id="main">
+  <section class="feat feat-game vela" id="top" data-tile="drift" data-x=".66" data-tone="clear">
+    <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/earthset.jpg"><img src="assets/img/earthset.jpg" width="2400" height="1600" alt=""></picture>
+    <canvas role="img" aria-label="小太空船在隕石之間漂流，點一下會發射並被後座力推開"></canvas>
+    <div class="feat-text">
+      <h1 data-blur>Velastra</h1>
+      <p>目前製作中的太空漂流遊戲。</p>
+      <div class="ctl">
+        <button type="button" data-act="fire">發射</button>
+        <button type="button" data-act="float" aria-pressed="true">飄浮感</button>
+        <button type="button" data-act="juice" aria-pressed="true">Game Juice</button>
+      </div>
+      <p class="out">點畫面任何地方發射</p>
+      <p class="concepts">這是物理示意，不是遊戲畫面。</p>
+    </div>
+  </section>
+
+  <section class="about" data-tone="paper">
+    <p class="lit">我希望可以把我學到的物理機制，應用在Velastra，讓遊戲可以多一層"Game Juice"，也就是利用物理增加回饋感的意思。</p>
+  </section>
+
+  <section class="books" id="shots" data-tone="night" aria-labelledby="shots-title">
+    <div class="books-head">
+      <h2 id="shots-title" data-blur>遊戲截圖</h2>
+      <p>選一張翻開，再點一下看大圖。</p>
+    </div>
+    <ul class="books-row" data-rise>
+      <li class="book" style="--fx:0.5"><button type="button" aria-expanded="false"><img src="assets/img/velastra/01.jpg" width="1080" height="1920" alt="從基地下方往上看，懸空的艙室亮著燈，底下是圓形主艙" loading="lazy" decoding="async"><span>懸臂之下</span></button></li>
+      <li class="book open" style="--fx:0.62"><button type="button" aria-expanded="true"><img src="assets/img/velastra/02.jpg" width="1080" height="1920" alt="整座基地漂浮在紫色星雲前，落地窗透出暖光" loading="lazy" decoding="async"><span>星雲中的家</span></button></li>
+      <li class="book" style="--fx:0.48"><button type="button" aria-expanded="false"><img src="assets/img/velastra/03.jpg" width="1080" height="1920" alt="從落地窗往外看，藍色星雲和遠處的恆星" loading="lazy" decoding="async"><span>窗外星海</span></button></li>
+      <li class="book" style="--fx:0.56"><button type="button" aria-expanded="false"><img src="assets/img/velastra/04.jpg" width="1080" height="1920" alt="深藍色主艙外牆上的圓形艙門，亮著一圈藍光" loading="lazy" decoding="async"><span>主艙</span></button></li>
+      <li class="book" style="--fx:0.5"><button type="button" aria-expanded="false"><img src="assets/img/velastra/05.jpg" width="1080" height="1920" alt="從上方看基地，長走廊連接主艙和掀開屋頂的艙室" loading="lazy" decoding="async"><span>鳥瞰長廊</span></button></li>
+      <li class="book" style="--fx:0.62"><button type="button" aria-expanded="false"><img src="assets/img/velastra/06.jpg" width="1080" height="1920" alt="二樓艙室外牆的轉角，背後是紫色星雲" loading="lazy" decoding="async"><span>二樓轉角</span></button></li>
+      <li class="book" style="--fx:0.3"><button type="button" aria-expanded="false"><img src="assets/img/velastra/07.jpg" width="1080" height="1920" alt="明亮的艙室內部，有觀景窗、天窗和金屬地板" loading="lazy" decoding="async"><span>艙內一隅</span></button></li>
+      <li class="book" style="--fx:0.4"><button type="button" aria-expanded="false"><img src="assets/img/velastra/08.jpg" width="1080" height="1920" alt="從側面看兩層艙室，樓下的落地窗亮著燈" loading="lazy" decoding="async"><span>側影</span></button></li>
+      <li class="book" style="--fx:0.42"><button type="button" aria-expanded="false"><img src="assets/img/velastra/09.jpg" width="1080" height="1920" alt="從正上方俯瞰整座基地，走廊一路連到圓形主艙" loading="lazy" decoding="async"><span>俯瞰基地</span></button></li>
+      <li class="book" style="--fx:0.56"><button type="button" aria-expanded="false"><img src="assets/img/velastra/10.jpg" width="1080" height="1920" alt="從下方看發光的艙室，周圍散著彩色漂流物" loading="lazy" decoding="async"><span>漂流物與燈火</span></button></li>
+    </ul>
+  </section>
+
+  <section class="tale" data-tone="paper">
+    <h2 data-blur>和朋友一起漂流的家</h2>
+    <div class="tale-text">
+      <p>Velastra 是 2～4 人的合作遊戲，一個人也可以玩。</p>
+      <p>大家住在同一座太空基地，一起佈置、擴建，隨著基地漂流向新的區域，到大型殘骸裡解謎，慢慢拼出一群太空旅伴的故事。</p>
+    </div>
+    <ul class="tale-rules">
+      <li>
+        <h3>家是安全的</h3>
+        <p>氧氣用完只會被送回基地，身上的物品都會留著。</p>
+      </li>
+      <li>
+        <h3>外面有故事</h3>
+        <p>殘骸裡的謎題靠合作解開，不用戰鬥，也不限時間。</p>
+      </li>
+      <li>
+        <h3>回憶可以掛在牆上</h3>
+        <p>找到的回憶物品可以閱讀，也可以擺在房間裡。</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="ideas" data-tone="paper">
+    <div data-rise>
+      <h2>飄浮感</h2>
+      <p>讓太空漂流的行動有飄浮感。</p>
+      <p>上面的示意裡，把「飄浮感」關掉，船會很快停住；打開之後，推一下就會一直滑下去。</p>
+    </div>
+    <div data-rise>
+      <h2>後座力</h2>
+      <p>打擊的後座力，也是遊戲物理的一部分。</p>
+      <p>每次發射，船都會被推往反方向。關掉「Game Juice」，就看得出少了震動和火花的差別。</p>
+    </div>
+    <div data-rise>
+      <h2>跳躍和碰撞</h2>
+      <p>遊戲裡的跳躍和碰撞都牽涉到物理，我先在課堂上把它們寫過一遍。</p>
+      <p class="links"><a class="go" href="physics.html#w-projectile">拋體運動</a><a class="go" href="physics.html#w-box">箱中反彈</a><a class="go" href="physics.html#w-sling">彈弓射擊</a></p>
+    </div>
+  </section>
+
+  <section class="now" id="now" data-tone="night">
+    <h2 data-blur>目前做到哪裡</h2>
+    <ul>
+      <li>
+        <h3>漂流和走路</h3>
+        <p>艙外是無重力，推一下就會一直漂，按 X 才會煞車。整個身體進到艙內，重力才會出現。</p>
+      </li>
+      <li>
+        <h3>蓋自己的基地</h3>
+        <p>放下零件前會先看到全像預覽：綠色可以蓋，紅色會說明原因。艙室可以往上疊，還有六種走廊、三種樓梯、落地窗、隔牆和自動門。拆掉會退回全部材料。</p>
+      </li>
+      <li>
+        <h3>生活</h3>
+        <p>要顧食物、水和氧氣，也可以撿漂流物來製作。家具有 20 件，可以換顏色。</p>
+      </li>
+      <li>
+        <h3>研究和存檔</h3>
+        <p>研究台有 7 項研究。進度可以存檔，從主選單接著玩。</p>
+      </li>
+      <li>
+        <h3>多人連線</h3>
+        <p>2～4 人可以在同一個區域網路一起玩。</p>
+      </li>
+      <li>
+        <h3>第一章〈沉睡的薇拉〉</h3>
+        <p>找到漂在遠處的殘骸，修好它，喚醒裡面的 AI 薇拉，再把她接回基地。</p>
+      </li>
+      <li>
+        <h3>還沒完成</h3>
+        <p>升級系統、第二章之後的劇情、網際網路連線和角色走路動畫。</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="log" id="log" data-tone="paper">
+    <h2 data-blur>開發紀錄</h2>
+    <p class="log-tools">使用 Unity 6、HDRP、Blender 和 C#</p>
+    <ol>
+      <li>
+        <small>2026 年 10 月 9 日</small>
+        <h3>圓形主艙</h3>
+        <p>Blender 做的圓形主艙、走廊和圓形艙門接進 Unity。</p>
+      </li>
+      <li>
+        <small>10 月 18 日</small>
+        <h3>六種走廊</h3>
+        <p>舊的走廊全部換掉，改成六種可以互相連接的走廊。</p>
+      </li>
+      <li>
+        <small>10 月 23 日</small>
+        <h3>可以往上疊的艙室</h3>
+        <p>基地開始有第二層，後來又加上三種樓梯。</p>
+      </li>
+      <li>
+        <small>11 月 28 日</small>
+        <h3>油畫風</h3>
+        <p>加上整個畫面的油畫風 shader，再自己調整參數。</p>
+      </li>
+      <li>
+        <small>11 月 29 日</small>
+        <h3>樓梯為什麼會卡</h3>
+        <p>站在 U 型樓梯上只剩 25 FPS，離開後約 200 FPS。用 Profiler 看到主執行緒在等 GPU，判斷是好幾層半透明玻璃疊在眼前，所以把玻璃改成單面，並拿掉多餘的透明塗層。</p>
+      </li>
+      <li>
+        <small>12 月 5 日</small>
+        <h3>全景落地窗</h3>
+        <p>整面牆都是玻璃，相鄰的兩片沒有接縫，轉角是圓弧。</p>
+      </li>
+      <li>
+        <small>12 月 7 日</small>
+        <h3>整個身體進艙才有重力</h3>
+        <p>加入隔牆、室內滑門和自動門，也修改了重力出現的時機。</p>
+      </li>
+      <li>
+        <small>12 月 11 日</small>
+        <h3>太空短片</h3>
+        <p>做了 9:16 的自動運鏡工具，拍出 13 個鏡頭的 30 秒短片。</p>
+      </li>
+      <li>
+        <small>12 月 12 日</small>
+        <h3>天窗和深海藍介面</h3>
+        <p>頂樓可以裝透明天窗，所有選單換成同一套深海藍。</p>
+      </li>
+    </ol>
+    <p class="todo">待補：試玩連結</p>
+  </section>
+</main>
+
+<dialog class="shot" id="shot" aria-labelledby="shot-title">
+  <div class="pdf-head">
+    <h2 id="shot-title"></h2>
+    <button type="button" data-step="-1">上一張</button>
+    <button type="button" data-step="1">下一張</button>
+    <button type="button" data-close>關閉</button>
+  </div>
+  <img alt="">
+</dialog>
+
+<footer class="foot" data-tone="night">
+  <p class="foot-name" aria-hidden="true">陶以恩</p>
+  <a href="journey.html">學習歷程</a>
+  <a href="physics.html">讓物理動起來</a>
+  <a href="files.html">檔案庫</a>
+  <a class="go" href="#top">回到開頭</a>
+  <p class="legal"><span>Copyright © 2026 陶以恩</span><span>衛道中學</span></p>
+</footer>
+
+<div class="intro-box" id="intro">
+  <canvas aria-hidden="true"></canvas>
+  <p class="hero-title">衛道中學<br>學習歷程檔案</p>
+  <button type="button">跳過</button>
+  <i aria-hidden="true"></i>
+</div>
+
+<script src="assets/js/intro.js"></script>
+<script src="assets/js/works.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/sims.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/velastra.js"></script>
+</body>
+</html>

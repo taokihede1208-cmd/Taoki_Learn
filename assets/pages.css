@@ -1,0 +1,201 @@
+/* 多頁網站新增的版面。基礎樣式在 style.css */
+
+/* 換頁：一片螢光綠掃過 */
+body::after{content:"";position:fixed;inset:0;z-index:90;background:var(--green);transform:scaleY(0);transform-origin:50% 100%;pointer-events:none}
+.leave body::after{transform:none;transition:transform .32s cubic-bezier(.7,0,.3,1)}
+.enter body::after{animation:wipe .55s .05s cubic-bezier(.7,0,.2,1) both}
+@keyframes wipe{from{transform:none;transform-origin:50% 0}to{transform:scaleY(0);transform-origin:50% 0}}
+
+.nav a[aria-current]:not(.nav-name){text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.course h2{font-size:clamp(24px,2.4vw,40px);margin-bottom:16px}
+.course p+p{margin-top:16px}
+.todo{color:#62665f;font-weight:500}
+
+/* 滿版精選 */
+.feat{position:relative;height:100svh;min-height:600px;overflow:clip;background:#06171a;color:#fff}
+.feat img,.feat canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feat img{filter:brightness(.42) saturate(.9)}
+.feat canvas{touch-action:pan-y}
+.feat-text{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(36px,8svh,84px);pointer-events:none}
+.feat-text a,.feat-text button{pointer-events:auto}
+.feat-text h1,.feat-text h2{font-size:clamp(44px,6.6vw,108px);line-height:1.12;letter-spacing:.02em;margin:0 0 .16em -.03em}
+.feat-4d h2{font-size:clamp(38px,5.4vw,88px)}
+.feat-text>p{font-size:var(--t-lead);line-height:1.6;max-width:30em}
+.feat-text>.out{font-size:15px}
+.feat-text>.concepts{font-size:16px;margin-top:4px}
+.feat-text .go{margin-top:12px}
+
+/* 物理頁標題 */
+.drop{position:relative;height:100svh;min-height:540px;overflow:clip;background:var(--green)}
+.drop-title{position:absolute;left:0;right:0;bottom:clamp(150px,22svh,210px);display:flex;justify-content:center;font-size:min(10vw,36svh);line-height:1.1;letter-spacing:.03em;white-space:nowrap}
+.drop-title span{display:block;will-change:transform;cursor:pointer;user-select:none;touch-action:manipulation}
+.drop-foot{position:absolute;inset:auto var(--pad) clamp(28px,5svh,52px);display:flex;align-items:flex-end;flex-wrap:wrap;gap:8px clamp(20px,5vw,96px)}
+.drop-foot .go{margin-left:auto}
+
+/* 作品停留：場景釘住，空白段決定停多久 */
+.hold{height:130svh}
+.js .copy>.lead,.js .copy>p:not([class]),.js .copy>.concepts,.js .copy>.ctl,.js .copy>.out,.js .copy>.go{transition:opacity .6s var(--out),transform .7s var(--out),visibility 0s,background-size .28s var(--out)}
+.js .scene:not(.s1) .copy>.lead,.js .scene:not(.s1) .copy>p:not([class]),
+.js .scene:not(.s2) .copy>.concepts,.js .scene:not(.s2) .copy>.ctl,.js .scene:not(.s2) .copy>.out,
+.js .scene:not(.s3) .copy>.go{opacity:0;visibility:hidden;transform:translateY(22px)}
+.copy>p:not([class]){transition-delay:.12s!important}
+
+.pager{position:fixed;right:var(--pad);bottom:clamp(28px,7svh,76px);z-index:40;display:flex;align-items:center;gap:20px;color:#fff;font-weight:700;visibility:hidden;opacity:0;transition:opacity .25s,color .25s}
+.pager.on{visibility:visible;opacity:1}
+.pager.dark{color:var(--ink)}
+.pager button{min-height:48px;font-size:17px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.pager button:hover{text-decoration-thickness:5px}
+.pager span{font-family:var(--mono);font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pager-line{position:fixed;right:0;top:0;width:6px;height:100svh;background:currentColor;transform:scaleY(0);transform-origin:50% 0}
+
+/* 內頁標題 */
+.page-head{padding:clamp(130px,24svh,260px) var(--pad) clamp(48px,8vw,120px)}
+.page-head h1{font-size:clamp(48px,7.6vw,122px);line-height:1.12;letter-spacing:.03em;margin-left:-.04em}
+.page-head p{font-size:var(--t-lead);margin-top:clamp(16px,2vw,32px)}
+
+/* 學習歷程 */
+.chapter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:24px clamp(24px,5vw,96px);padding:clamp(48px,8vw,130px) var(--pad)}
+.chapter-head h2{position:sticky;top:calc(var(--nav) + 20px);font-size:clamp(38px,4.8vw,78px);letter-spacing:.02em}
+.chapter.empty{padding-block:clamp(28px,4vw,64px);align-items:baseline}
+.chapter.empty h2{position:static;color:#8a8f86}
+.kind{margin-bottom:clamp(64px,9vw,150px);scroll-margin-top:calc(var(--nav) + 20px)}
+.kind:last-child{margin-bottom:0}
+.kind h3{font-size:clamp(22px,2vw,32px);margin-bottom:clamp(12px,1.6vw,28px)}
+.entry+.entry{margin-top:clamp(56px,7vw,120px)}
+.art{position:relative;aspect-ratio:16/9;overflow:clip;background:var(--ink)}
+.art canvas{position:absolute;inset:0;width:100%;height:100%}
+.art-tesseract{background:#06171a}
+.art-polygon{background:var(--green)}
+.art-drift{background:#16202e}
+.entry>img{width:100%}
+.entry-text{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;align-items:baseline;margin-top:clamp(14px,1.6vw,26px)}
+.entry h4{font-size:clamp(27px,3vw,50px);font-weight:900;font-family:var(--display);line-height:1.12;letter-spacing:.02em}
+.entry h4 a{text-decoration:none;background:linear-gradient(var(--green),var(--green)) 0 70%/0 46% no-repeat;transition:background-size .3s var(--out)}
+.entry h4 a:hover,.entry h4 a:focus-visible{background-size:100% 46%}
+.entry-date{font-weight:700;white-space:nowrap}
+.entry-text p:not(.entry-date){grid-column:1/-1;max-width:40em}
+.acts{display:flex;flex-wrap:wrap;gap:0 28px}
+.acts>*{min-height:44px;display:inline-flex;align-items:center;font-weight:700;text-decoration:underline;text-underline-offset:6px}
+
+/* 檔案庫 */
+.shelf{padding:0 var(--pad) clamp(96px,14vw,220px)}
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:4px clamp(28px,5vw,88px);margin-bottom:clamp(28px,4vw,64px)}
+.filters div{display:flex;flex-wrap:wrap;gap:0 22px}
+.filters button{min-height:48px;font-size:var(--t-lead);font-weight:700;color:#62665f}
+.filters button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:7px}
+.filters button[aria-pressed=true]{color:var(--ink);background:linear-gradient(var(--green),var(--green)) 0 72%/100% 40% no-repeat}
+.filters p{margin-left:auto;font-weight:700}
+.row.big{padding:12px 0 20px}
+.row.big b{font-size:clamp(25px,2.6vw,42px);line-height:1.15;font-weight:900;font-family:var(--display)}
+
+/* Velastra */
+.ideas{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(72px,11vw,190px) 24px;padding:0 var(--pad) clamp(112px,16vw,260px)}
+.ideas>div{grid-column:1/span 7}
+.ideas>div:nth-child(even){grid-column:6/-1}
+.ideas h2{font-size:clamp(30px,4vw,66px);margin-bottom:.22em}
+.ideas p{font-size:var(--t-lead);line-height:1.75;max-width:30em}
+.ideas p+p{margin-top:10px}
+.ideas .links{display:flex;flex-wrap:wrap;gap:4px 36px}
+
+.foot a:not(.go){min-height:44px;display:inline-flex;align-items:center;text-underline-offset:6px}
+.foot{gap:8px 32px}
+
+@media (max-width:820px){
+  .nav{gap:9px}
+  .nav nav{gap:10px}
+  .nav a,.nav button{font-size:14px}
+  .nav .nav-name{font-size:17px}
+  .motion span{display:none}
+  .hold{height:85svh}
+  .pager{right:calc(var(--pad) + 4px);bottom:clamp(12px,3svh,28px);gap:12px}
+  .pager button{font-size:15px}
+  .pager span{font-size:13px}
+  .pager-line{width:4px}
+  .copy .go{font-size:17px}
+  .drop-title{flex-wrap:wrap;justify-content:flex-start;left:calc(var(--pad) - .04em);right:0;width:3.4em;font-size:min(21vw,19svh);line-height:1.12}
+  .chapter{grid-template-columns:1fr}
+  .chapter-head h2{position:static}
+  .entry-text{grid-template-columns:1fr}
+  .filters p{margin-left:0}
+  .ideas>div,.ideas>div:nth-child(even){grid-column:1/-1}
+}
+/* 矮手機：收起觀念列，讓動畫和文字都放得下 */
+@media (max-width:820px) and (max-height:760px){
+  .copy .concepts:not(:has(a)){display:none}
+}
+/* 橫放手機等極矮畫面：不釘住 */
+@media (max-height:580px){
+  .scene{position:relative;height:auto;min-height:680px}
+  .hold{display:none}
+  .pager{display:none}
+}
+@media (min-height:581px){.scene{min-height:0}}
+@media (prefers-reduced-motion:reduce){
+  body::after{display:none}
+}
+
+/* Velastra：截圖書櫃。每本書寬度平分，翻開的那本展開成完整的 9:16 */
+.books{--h:clamp(400px,74svh,860px);--w:calc(var(--h)*.5625);padding:clamp(88px,13vw,180px) 0;overflow:clip}
+.books-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 48px;padding:0 var(--pad);margin-bottom:clamp(28px,4vw,60px)}
+.books-head p{font-size:var(--t-lead)}
+.books-row{display:flex;gap:4px;height:var(--h);margin:0 var(--pad)}
+.book{flex:1 1 0px;min-width:0;transition:flex-grow .7s var(--out),flex-basis .7s var(--out)}
+.book.open{flex:0 0 var(--w)}
+.book button{position:relative;display:block;width:100%;height:100%;overflow:clip}
+.book img{position:absolute;top:0;left:calc((100% - var(--w))*var(--fx,.5));width:var(--w);height:100%;max-width:none;object-fit:cover}
+.book button::after{content:"";position:absolute;inset:0;transition:opacity .5s var(--out)}
+.book.open button::after{opacity:0}
+.book span{position:absolute;z-index:1;left:0;right:0;bottom:22px;margin:auto;width:max-content;writing-mode:vertical-rl;font:900 clamp(17px,1.4vw,22px)/1.2 var(--display);letter-spacing:.12em;transition:opacity .3s}
+.book.open span{opacity:0}
+.book button:focus-visible{outline-offset:-3px}
+.shot[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.shot>img{width:100%;height:100%;min-height:0;object-fit:contain;padding:0 var(--pad) 20px}
+
+/* Velastra：遊戲介紹、進度、開發紀錄 */
+.tale,.now,.log{padding:clamp(96px,13vw,200px) var(--pad)}
+.tale{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,4vw,64px) 24px}
+.tale>h2{grid-column:1/span 6}
+.tale-text{grid-column:7/-1}
+.tale-text p{font-size:var(--t-lead);line-height:1.8;max-width:32em}
+.tale-text p+p{margin-top:12px}
+.tale-rules{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,72px);margin-top:clamp(32px,5vw,80px)}
+.tale h3,.now h3,.log h3{font-size:clamp(22px,2vw,32px);line-height:1.3}
+.tale-rules p{margin-top:10px;max-width:24em}
+.now{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:40px clamp(24px,5vw,96px);align-items:start}
+.now>h2{position:sticky;top:calc(var(--nav) + 24px)}
+.now li+li{margin-top:clamp(32px,3.6vw,56px)}
+.now li p{font-size:var(--t-lead);line-height:1.8;max-width:34em;margin-top:8px}
+.log-tools{font-size:var(--t-lead);margin-top:16px}
+.log ol{margin:clamp(48px,6vw,96px) 0 clamp(40px,5vw,80px)}
+.log li{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,3.6fr) minmax(0,6fr);gap:6px 24px;align-items:baseline}
+.log li+li{margin-top:clamp(28px,3vw,48px)}
+.log small{font-size:var(--t-body);font-weight:700;font-variant-numeric:tabular-nums}
+.log li p{max-width:34em}
+@media (max-width:820px){
+  .books{--h:clamp(380px,66svh,620px)}
+  .books-row{margin:0;padding:0 var(--pad);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+  .books-row::-webkit-scrollbar{display:none}
+  .book{flex:0 0 60px}
+  .tale>h2,.tale-text{grid-column:1/-1}
+  .tale-rules,.now,.log li{grid-template-columns:minmax(0,1fr)}
+  .now>h2{position:static}
+}
+
+/* 頁尾版權 */
+.legal{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:0 24px;margin-top:12px;font-size:15px;font-weight:500}
+
+/* 載入動畫（assets/js/intro.js） */
+.intro{overflow:hidden}
+.intro body::before{content:"";position:fixed;inset:0;z-index:94;background:#070d1c}
+.intro-box{display:none;position:fixed;inset:0;z-index:95;color:#fff;cursor:pointer}
+.intro .intro-box,.intro-out .intro-box{display:block}
+.intro-out .intro-box{pointer-events:none}
+.intro-box canvas{position:absolute;inset:0;width:100%;height:100%}
+.intro-box .hero-name{visibility:hidden}
+.intro-box .hero-title{position:absolute;left:var(--pad);bottom:clamp(28px,5svh,52px);animation:up 1s .5s var(--out) backwards}
+.intro-box button{position:absolute;right:var(--pad);bottom:clamp(28px,5svh,52px);min-width:48px;min-height:48px;font-weight:700;text-decoration:underline;text-underline-offset:6px}
+.intro-box i{position:absolute;inset:auto 0 0;height:4px;background:linear-gradient(90deg,#63fe13,#5cf0c0 48%,#7fd4ff);transform:scaleX(0);transform-origin:0 50%}
+.intro-out .intro-box>:not(canvas,.hero-name){opacity:0;transition:opacity .3s}
+/* 動畫結束才開始播頁面自己的進場；首頁大名由星點直接接手 */
+.intro main .ch,.intro .hero-foot{animation-play-state:paused!important}
+.intro .hero-name span,.intro-out .hero-name span,.named .hero-name span{animation:none!important}

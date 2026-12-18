@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>讓物理動起來｜陶以恩</title>
+<meta name="description" content="高一課程學習成果：用 Python 和 VPython 把物理課學到的東西寫成程式，十件作品都能在網頁上操作。">
+<meta name="theme-color" content="#63fe13">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/fonts/display.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pages.css">
+<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/mobile.css" media="(max-width:820px)">
+<script src="assets/js/boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="nav" data-tone="clear">
+  <a class="nav-name" href="index.html">陶以恩</a>
+  <nav aria-label="主選單">
+    <a href="index.html">首頁</a>
+    <a href="journey.html">學習歷程</a>
+    <a href="physics.html" aria-current="page">物理</a>
+    <a href="velastra.html">Velastra</a>
+    <a href="files.html">檔案庫</a>
+  </nav>
+  <button type="button" class="motion" id="motion"></button>
+</header>
+
+<main id="main">
+  <section class="drop" id="top" data-tone="clear">
+    <h1 class="drop-title" aria-label="讓物理動起來"><span aria-hidden="true">讓</span><span aria-hidden="true">物</span><span aria-hidden="true">理</span><span aria-hidden="true">動</span><span aria-hidden="true">起</span><span aria-hidden="true">來</span></h1>
+    <div class="drop-foot">
+      <p class="hero-title">Python 與微控制器</p>
+      <p class="hero-sub">高一課程學習成果，115-1</p>
+      <button type="button" class="go" id="again">再掉一次</button>
+    </div>
+  </section>
+
+  <section class="about" id="about" data-tone="paper">
+    <p class="lit">用 Python 和 VPython 把物理課學到的東西，寫成程式：從迴圈、向量開始，做到拋體、碰撞和行星軌道，最後完成迷宮與彈弓遊戲。</p>
+    <div class="course">
+      <h2>修課動機</h2>
+      <p>我未來想讀資訊工程，目前正在製作太空漂流遊戲 Velastra。遊戲裡的跳躍和碰撞都牽涉到物理，這門課對我來說幫助很大。</p>
+      <p><a class="go" id="read-pdf" href="files/python-vpython-115-1.pdf" target="_blank" rel="noopener">翻閱原始 PDF</a></p>
+    </div>
+  </section>
+
+  <section class="index" id="works" data-tone="night">
+    <div class="index-head">
+      <h2>作品一覽</h2>
+      <p>每一件都照原本的程式邏輯重寫成網頁版，可以直接拖、拉、調整。</p>
+    </div>
+    <ul class="names">
+      <li><a href="#w-axes">三軸座標<small>09/11</small></a></li>
+      <li><a href="#w-rise">上升的球<small>09/18</small></a></li>
+      <li><a href="#w-projectile">拋體運動<small>09/18</small></a></li>
+      <li><a href="#w-box">箱中反彈<small>10/02</small></a></li>
+      <li><a href="#w-orbit">行星軌道<small>10/30</small></a></li>
+      <li><a href="#w-fourier">正弦波線稿<small>11/06</small></a></li>
+      <li><a href="#w-maze">無限迷宮<small>11/27</small></a></li>
+      <li><a href="#w-sling">彈弓射擊<small>12/04</small></a></li>
+      <li><a href="#w-tesseract">4D 方塊<small>課外</small></a></li>
+      <li><a href="#w-polygon">多邊形反彈<small>課外</small></a></li>
+    </ul>
+  </section>
+
+  <div class="stack" id="stack">
+
+    <section class="scene" id="w-axes" data-scene="axes" data-tone="clear">
+      <div class="inner">
+        <img class="scene-img" src="assets/img/orion.jpg" width="1074" height="895" alt="" loading="lazy">
+        <canvas role="img" aria-label="紅、藍、綠三支箭頭分別指向 x、y、z 方向，尖端各有一顆小球，可以拖曳旋轉"></canvas>
+        <div class="copy">
+          <p class="when">課堂作業 09/11</p>
+          <h3>三軸座標</h3>
+          <p class="lead">用向量畫出方向</p>
+          <p>用 arrow 畫出 x、y、z 三個方向，再用小球標出每個箭頭的尖端。紅色是 x，藍色是 y，綠色是 z。</p>
+          <p class="concepts">向量 vec、arrow、sphere</p>
+          <p class="out">左右拖曳可以轉動</p>
+          <button type="button" class="go" data-code="axes">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene light" id="w-rise" data-scene="rise" data-tone="clear-dark">
+      <div class="inner">
+        <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/skystudy.jpg"><img class="scene-img" src="assets/img/skystudy.jpg" width="2000" height="1432" alt="" loading="lazy"></picture>
+        <canvas role="img" aria-label="一顆青色的球往上飄，同時變大、變透明"></canvas>
+        <div class="copy">
+          <p class="when">課堂作業 09/18</p>
+          <h3>上升的球</h3>
+          <p class="lead">迴圈讓物體動起來</p>
+          <p>球在無限迴圈裡一格一格往上飄，同時變大、變透明，最後消失在畫面上方。</p>
+          <p class="concepts">while 迴圈、rate()、物件屬性</p>
+          <div class="ctl"><button type="button" data-act="break" aria-pressed="true">加上 break</button></div>
+          <p class="out" aria-hidden="true"></p>
+          <button type="button" class="go" data-code="rise">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene light" id="w-projectile" data-scene="projectile" data-tone="clear-dark">
+      <div class="inner">
+        <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/lunar.jpg"><img class="scene-img" src="assets/img/lunar.jpg" width="2000" height="2022" alt="" loading="lazy"></picture>
+        <canvas role="img" aria-label="球斜拋出去，畫出拋物線後落地"></canvas>
+        <div class="copy">
+          <p class="when">課堂作業 09/18</p>
+          <h3>拋體運動</h3>
+          <p class="lead">重力只改變垂直速度</p>
+          <p>球以水平速度 10、垂直速度 15 斜拋出去，畫出拋物線，碰到地面就停下來了。</p>
+          <p class="concepts">拋體運動、dt 時間步、重力加速度</p>
+          <div class="ctl">
+            <label>vx <input type="range" data-param="vx" min="4" max="12" step="1" value="10"><output>10</output></label>
+            <label>vy <input type="range" data-param="vy" min="8" max="18" step="1" value="15"><output>15</output></label>
+            <button type="button" data-act="indent" aria-pressed="false">拿掉重力那行的縮排</button>
+          </div>
+          <p class="out" aria-hidden="true"></p>
+          <button type="button" class="go" data-code="projectile">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene" id="w-box" data-scene="box" data-tone="clear">
+      <div class="inner">
+        <canvas role="img" aria-label="綠球在紅藍牆面的箱子裡不停反彈"></canvas>
+        <div class="copy">
+          <p class="when">課堂作業 10/02</p>
+          <h3>箱中反彈</h3>
+          <p class="lead">撞牆就讓速度反向</p>
+          <p>球在六面牆的箱子裡不停地反彈。擋住鏡頭的那面牆會自動變透明，從任何角度都看得到球。</p>
+          <p class="concepts">3D 碰撞、法向量、內積 dot</p>
+          <div class="ctl">
+            <label>速度 <input type="range" data-param="speed" min="0.4" max="3" step="0.1" value="1.2"><output>1.2</output></label>
+            <button type="button" data-act="kick">換個方向</button>
+          </div>
+          <p class="out" aria-hidden="true"></p>
+          <button type="button" class="go" data-code="box">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene" id="w-orbit" data-scene="orbit" data-tone="clear">
+      <div class="inner">
+        <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/galaxy.jpg"><img class="scene-img" src="assets/img/galaxy.jpg" width="2400" height="1350" alt="" loading="lazy"></picture>
+        <canvas role="img" aria-label="六個天體繞著太陽畫出橢圓軌道"></canvas>
+        <div class="copy">
+          <p class="when">課堂作業 10/30</p>
+          <h3>行星軌道</h3>
+          <p class="lead">驗證克卜勒第三定律</p>
+          <p>六個天體從近日點出發，只靠萬有引力就畫出橢圓軌道。繞完一圈時，程式自動算出週期。</p>
+          <p class="concepts">萬有引力、橢圓軌道、T²/r³</p>
+          <div class="ctl"><label>時間 <input type="range" data-param="speed" min="0.1" max="1.2" step="0.1" value="0.4"><output>0.4</output> 年／秒</label></div>
+          <p class="out">等第一顆行星繞完一圈⋯</p>
+          <button type="button" class="go" data-code="orbit">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene light" id="w-fourier" data-scene="fourier" data-tone="clear-dark">
+      <div class="inner">
+        <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/eddies.jpg"><img class="scene-img" src="assets/img/eddies.jpg" width="2000" height="1996" alt="" loading="lazy"></picture>
+        <canvas role="img" aria-label="許多轉動的圓疊加起來，畫出一艘火箭的輪廓"></canvas>
+        <div class="copy">
+          <p class="when">課堂作業 11/06</p>
+          <h3>正弦波線稿</h3>
+          <p class="lead">把波疊成初音未來</p>
+          <p>data 存了很多組係數，每組是一條曲線。把正弦波一個個加起來，就畫出整張角色線稿，這個方法叫傅立葉級數。</p>
+          <p class="concepts">這裡改用火箭示範同一個方法，<a href="https://tomizonor.wordpress.com/2013/05/10/hatsune-miku-curve/" target="_blank" rel="noopener">角色曲線請見原作者</a></p>
+          <div class="ctl"><label>疊加 <input type="range" data-param="k" min="1" max="60" step="1" value="24"><output>24</output> 個波</label></div>
+          <button type="button" class="go" data-code="fourier">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene" id="w-maze" data-scene="maze" data-tone="clear">
+      <div class="inner">
+        <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/citylights.jpg"><img class="scene-img" src="assets/img/citylights.jpg" width="2000" height="1333" alt="" loading="lazy"></picture>
+        <canvas role="img" aria-label="程式隨機挖出一座迷宮，紅球自己找路走到綠色終點"></canvas>
+        <div class="copy">
+          <p class="when">課堂作業 11/27</p>
+          <h3>無限迷宮</h3>
+          <p class="lead">用堆疊挖出迷宮，再自動走完</p>
+          <p>每一關先隨機產生一座新迷宮，保證從起點一定走得到終點。紅球自己找路，走錯就退回來換條路，過關後會進入更大的下一關。</p>
+          <p class="concepts">二維串列、堆疊 stack、深度優先搜尋、回溯</p>
+          <div class="ctl">
+            <label>速度 <input type="range" data-param="speed" min="4" max="60" step="2" value="14"><output>14</output></label>
+            <button type="button" data-act="next">直接到下一關</button>
+          </div>
+          <p class="out" aria-hidden="true"></p>
+          <button type="button" class="go" data-code="mazeA,mazeB">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene light" id="w-sling" data-scene="sling" data-tone="clear-dark">
+      <div class="inner">
+        <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/pinkcloud.jpg"><img class="scene-img" src="assets/img/pinkcloud.jpg" width="2000" height="1778" alt="" loading="lazy"></picture>
+        <canvas role="img" aria-label="彈弓把小鳥射向柱子上的目標，可以拖曳小鳥改變角度"></canvas>
+        <div class="copy">
+          <p class="when">課堂作業 12/04</p>
+          <h3>彈弓射擊</h3>
+          <p class="lead">反推發射速度</p>
+          <p>鳥被拉到彈弓後方。程式依照拉弓的方向，算出剛好能打中目標的速度。打中目標後，目標被撞飛並一邊旋轉，兩個都落地才結束。</p>
+          <p class="concepts">拋體公式、atan2、compound、碰撞判斷</p>
+          <div class="ctl"><button type="button" data-act="fire">發射</button></div>
+          <p class="out">往後拖曳小鳥，放開就發射</p>
+          <button type="button" class="go" data-code="slingA,slingB">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene" id="w-tesseract" data-scene="tesseract" data-tone="clear">
+      <div class="inner">
+        <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/helix.jpg"><img class="scene-img" src="assets/img/helix.jpg" width="2000" height="2238" alt="" loading="lazy"></picture>
+        <canvas role="img" aria-label="旋轉的四維方塊線框，可以拖曳改變視角"></canvas>
+        <div class="copy">
+          <p class="when">自主延伸，AI 輔助生成</p>
+          <h3>4D 方塊</h3>
+          <p class="lead">把第四維投影到 3D</p>
+          <p>事實上這個是因為好玩才做的，我覺得四維很有趣，所以就看了一下維基百科，再依照我的理解下提示詞。但其實我還是不太能理解。</p>
+          <p class="concepts">四維座標、旋轉矩陣、透視投影</p>
+          <div class="ctl"><label>x–w 旋轉 <input type="range" data-param="speed" min="0" max="2" step="0.1" value="0.5"><output>0.5</output></label></div>
+          <button type="button" class="go" data-code="tesseract">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+    <section class="scene light" id="w-polygon" data-scene="polygon" data-tone="clear-dark">
+      <div class="inner">
+        <picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/turner.jpg"><img class="scene-img" src="assets/img/turner.jpg" width="2000" height="1485" alt="" loading="lazy"></picture>
+        <canvas role="img" aria-label="球在多邊形裡反彈，每撞一次多邊形就多一個邊"></canvas>
+        <div class="copy">
+          <p class="when">自主延伸，AI 輔助生成</p>
+          <h3>多邊形反彈</h3>
+          <p class="lead">每撞一次多一個邊</p>
+          <p>球在正多邊形裡反彈，每撞到一次邊，多邊形就多一個邊，從三角形慢慢變得接近圓形。</p>
+          <p class="concepts">法向量、內積投影、反射公式</p>
+          <div class="ctl">
+            <label>速度 <input type="range" data-param="speed" min="0.4" max="4" step="0.2" value="1.2"><output>1.2</output></label>
+            <button type="button" data-act="reset">從三角形重來</button>
+          </div>
+          <p class="out" aria-hidden="true"></p>
+          <button type="button" class="go" data-code="polygon">看程式碼</button>
+        </div>
+      </div>
+    </section>
+    <div class="hold" aria-hidden="true"></div>
+
+  </div>
+
+  <section class="method" id="method" data-tone="paper">
+    <h2>我的做法</h2>
+    <div class="method-grid">
+      <figure><picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/trotting.jpg"><img src="assets/img/trotting.jpg" width="2000" height="1916" alt="1887 年的連續攝影：一匹快步前進的馬，動作被拆成一格一格" loading="lazy"></picture></figure>
+      <ol>
+        <li><b>01</b><h3>拆解公式</h3><p>位置、速度、dt</p></li>
+        <li><b>02</b><h3>建立物件</h3><p>box、sphere</p></li>
+        <li><b>03</b><h3>迴圈更新</h3><p>更新位置與狀態</p></li>
+        <li><b>04</b><h3>除錯調整</h3><p>修改程式</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="reflection" id="reflection" data-tone="ink">
+    <div class="sky"><picture><source media="(max-width:820px) and (orientation:portrait)" srcset="assets/img/m/earthset.jpg"><img src="assets/img/earthset.jpg" width="2400" height="1600" alt="獵戶座太空船繞到月球背面時，地球正沉入月平線" loading="lazy"></picture></div>
+    <div class="words">
+      <h2>心得與反思</h2>
+      <p>這一個課程讓我更確定了我未來一定會想往<strong>遊戲業</strong>發展，不只是因為我對<strong>寫程式這件事情從來不感到厭煩</strong>，甚至覺得非常有趣，更因為我對創造事物的熱情越燒越旺。從一開始的箭頭與斜拋，到後面的迷宮與憤怒鳥，我都深深喜愛，再加上老師的細心指導，讓我學會了許多python語法。</p>
+      <p>最令我印象深刻的是一開始的斜拋，我發現那顆球一直會亂跑，我從頭到尾一直<strong>找哪裡有錯</strong>，最後竟然發現<strong>沒有縮排</strong>，導致迴圈沒有正常執行。但在搞清楚為什麼之後，真的是<strong>成就感滿滿</strong>。</p>
+      <p>以前在玩遊戲時，只會找通關方法，但現在做遊戲與寫程式，讓我體會到不只程式邏輯要對，還要調出<strong>對使用者最友善的參數</strong>，這是我以前從來沒有想到的。讓介面<strong>一目瞭然</strong>是很重要的一部份，還有如果寫程式沒有<strong>注意整理縮排、亂設變數</strong>，也許一時知道那個東西是甚麼意思，未來協作與重新接觸時難免會不知道自己在寫甚麼。</p>
+      <p>在未來的日子裡，希望利用程式開發出廣受好評的遊戲，雖然大部分不是用python，但是學到的<strong>方法與邏輯</strong>一樣可以運用，像是<strong>角色移動、跳躍、關卡機制、物理碰撞系統</strong>等......。我希望可以把我學到的物理機制，應用在目前製作中的遊戲專案<strong>Velastra</strong>，讓遊戲可以多一層<strong>"Game Juice"</strong>，就是利用物理增加回饋感的意思，例如打擊的<strong>後座力</strong>等......，又或者是讓<strong>太空漂流的行動有飄浮感</strong>，這都牽涉到<strong>遊戲物理</strong>。</p>
+      <p class="thanks">感謝老師的指導，<br>讓我收穫滿滿。</p>
+    </div>
+  </section>
+
+
+</main>
+
+<div class="pager" id="pager" role="group" aria-label="切換作品">
+  <i class="pager-line" aria-hidden="true"></i>
+  <button type="button" id="prev">上一件</button>
+  <span id="count"></span>
+  <button type="button" id="next">下一件</button>
+</div>
+
+<footer class="foot" data-tone="night">
+  <p class="foot-name" aria-hidden="true">陶以恩</p>
+  <a href="journey.html">學習歷程</a>
+  <a href="velastra.html">Velastra</a>
+  <a href="files.html">檔案庫</a>
+  <a class="go" href="#top">回到開頭</a>
+  <p class="legal"><span>Copyright © 2026 陶以恩</span><span>衛道中學</span></p>
+</footer>
+
+<div class="intro-box" id="intro">
+  <canvas aria-hidden="true"></canvas>
+  <p class="hero-title">衛道中學<br>學習歷程檔案</p>
+  <button type="button">跳過</button>
+  <i aria-hidden="true"></i>
+</div>
+
+<script src="assets/js/intro.js"></script>
+<script src="assets/js/works.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/sims.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/physics.js"></script>
+</body>
+</html>

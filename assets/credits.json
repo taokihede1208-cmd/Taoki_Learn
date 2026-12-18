@@ -1,0 +1,66 @@
+{
+  "images": [
+    { "file": "img/sunrise.jpg", "title": "An orbital sunrise breaks above the clouds", "author": "NASA", "source": "https://images.nasa.gov/details/iss073e0028091", "license": "NASA image library; generally not subject to copyright in the United States" },
+    { "file": "img/aurora.jpg", "title": "View of the Earth limb with an aurora", "author": "NASA", "source": "https://images.nasa.gov/details/iss058e005282", "license": "NASA image library; generally not subject to copyright in the United States" },
+    { "file": "img/citylights.jpg", "title": "City lights of Sharjah and Ajman", "author": "NASA", "source": "https://images.nasa.gov/details/iss066e153994", "license": "NASA image library; generally not subject to copyright in the United States" },
+    { "file": "img/dunes.jpg", "title": "The Active Dunes of Nili Patera (PIA18244)", "author": "NASA/JPL-Caltech/Univ. of Arizona", "source": "https://images.nasa.gov/details/PIA18244", "license": "NASA image library; generally not subject to copyright in the United States" },
+    { "file": "img/lunar.jpg", "title": "View of crater Tsiolkovsky (AS15-97-13168)", "author": "NASA / Alfred M. Worden", "source": "https://images.nasa.gov/details/as15-97-13168", "license": "NASA image library; generally not subject to copyright in the United States" },
+    { "file": "img/helix.jpg", "title": "The Mark of a Dying Star (PIA03678)", "author": "NASA/JPL-Caltech/ESA", "source": "https://images.nasa.gov/details/PIA03678", "license": "NASA image library; generally not subject to copyright in the United States" },
+    { "file": "img/orion.jpg", "title": "Orion Nebula and Bow Shock (PIA04227)", "author": "NASA and the Hubble Heritage Team (STScI/AURA)", "source": "https://images.nasa.gov/details/PIA04227", "license": "NASA image library; generally not subject to copyright in the United States" },
+    { "file": "img/church.jpg", "title": "Twilight in the Wilderness, 1860", "author": "Frederic Edwin Church", "source": "https://www.clevelandart.org/art/1965.233", "license": "CC0 1.0, The Cleveland Museum of Art Open Access" },
+    { "file": "img/heade.jpg", "title": "Point Judith, Rhode Island, 1867-68", "author": "Martin Johnson Heade", "source": "https://www.clevelandart.org/art/1970.161", "license": "CC0 1.0, The Cleveland Museum of Art Open Access" },
+    { "file": "img/lilies.jpg", "title": "Water Lilies (Agapanthus), c. 1915-26", "author": "Claude Monet", "source": "https://www.clevelandart.org/art/1960.81", "license": "CC0 1.0, The Cleveland Museum of Art Open Access" },
+    { "file": "img/pinkcloud.jpg", "title": "The Pink Cloud, c. 1896", "author": "Henri-Edmond Cross", "source": "https://www.clevelandart.org/art/2020.106", "license": "CC0 1.0, The Cleveland Museum of Art Open Access" },
+    { "file": "img/turner.jpg", "title": "The Burning of the Houses of Lords and Commons, 1835", "author": "Joseph Mallord William Turner", "source": "https://www.clevelandart.org/art/1942.647", "license": "CC0 1.0, The Cleveland Museum of Art Open Access" },
+    { "file": "img/eddies.jpg", "title": "Pattern of downstream eddies in stratocumulus clouds over Pacific Ocean", "author": "NASA / Skylab 3", "source": "https://images.nasa.gov/details/sl3-121-2371", "license": "NASA image library; generally not subject to copyright in the United States" },
+    { "file": "img/skystudy.jpg", "title": "Sky Study, Paris, 1856-57", "author": "Charles Marville", "source": "https://www.clevelandart.org/art/1988.191", "license": "CC0 1.0, The Cleveland Museum of Art Open Access" },
+    {
+      "file": "img/nebula.jpg",
+      "title": "\"Cosmic Cliffs\" in the Carina Nebula (NIRCam Image)",
+      "author": "NASA, ESA, CSA, STScI",
+      "source": "https://images.nasa.gov/details/carina_nebula",
+      "license": "NASA image library; generally not subject to copyright in the United States",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "file": "img/galaxy.jpg",
+      "title": "Stars Gather in Downtown Milky Way (PIA13932)",
+      "author": "NASA/JPL-Caltech",
+      "source": "https://images.nasa.gov/details/PIA13932",
+      "license": "NASA/JPL image; free to use under the JPL image use policy",
+      "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+    },
+    {
+      "file": "img/earthset.jpg",
+      "title": "A Breathtaking Earthset from Orion (art002e021278)",
+      "author": "NASA / Artemis II crew",
+      "source": "https://images.nasa.gov/details/art002e021278",
+      "license": "NASA image library; generally not subject to copyright in the United States",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "file": "img/trotting.jpg",
+      "title": "\"Dread\" Trotting, 1887",
+      "author": "Eadweard J. Muybridge",
+      "source": "https://www.clevelandart.org/art/1978.97",
+      "license": "CC0 1.0, The Cleveland Museum of Art Open Access"
+    },
+    { "file": "img/velastra/01.jpg", "title": "Velastra：懸臂之下", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/02.jpg", "title": "Velastra：星雲中的家", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/03.jpg", "title": "Velastra：窗外星海", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/04.jpg", "title": "Velastra：主艙", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/05.jpg", "title": "Velastra：鳥瞰長廊", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/06.jpg", "title": "Velastra：二樓轉角", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/07.jpg", "title": "Velastra：艙內一隅", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/08.jpg", "title": "Velastra：側影", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/09.jpg", "title": "Velastra：俯瞰基地", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" },
+    { "file": "img/velastra/10.jpg", "title": "Velastra：漂流物與燈火", "author": "陶以恩", "source": "Velastra 遊戲截圖，2026-12-12", "license": "作者自有" }
+  ],
+  "fonts": [
+    { "name": "Noto Serif TC", "license": "SIL Open Font License 1.1", "source": "https://fonts.google.com/noto/specimen/Noto+Serif+TC" },
+    { "name": "Albert Sans", "license": "SIL Open Font License 1.1", "source": "https://fonts.google.com/specimen/Albert+Sans" },
+    { "name": "Noto Sans TC", "license": "SIL Open Font License 1.1", "source": "https://fonts.google.com/noto/specimen/Noto+Sans+TC" },
+    { "name": "JetBrains Mono", "license": "SIL Open Font License 1.1", "source": "https://fonts.google.com/specimen/JetBrains+Mono" }
+  ],
+  "layoutReference": "https://open-design.ai"
+}

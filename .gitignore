@@ -1,0 +1,10 @@
+# 只公開網站本身，以下留在自己電腦
+/tools/
+/網站文字.txt
+/DESIGN-HANDOFF.md
+/DESIGN-MANIFEST.json
+/image.png
+/*.pdf
+Thumbs.db
+desktop.ini
+.DS_Store
